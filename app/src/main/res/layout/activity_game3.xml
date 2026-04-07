@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/gameRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#c5d4c5">
+
+    <!-- ================= MOTHERBOARD (ANCHOR) ================= -->
+    <ImageView
+        android:id="@+id/motherboard"
+        android:layout_width="match_parent"
+        android:layout_height="300dp"
+        android:layout_gravity="center"
+        android:layout_marginTop="-65dp"
+        android:clickable="false"
+        android:focusable="false"
+        android:scaleType="fitCenter"
+        android:src="@drawable/motherboard"
+        android:importantForAccessibility="no" />
+
+
+    <ImageView
+        android:id="@+id/Slotram1"
+        android:layout_width="60dp"
+        android:layout_height="150dp"
+        android:background="@android:color/transparent" />
+
+    <ImageView
+        android:id="@+id/SlotCpu1"
+        android:layout_width="60dp"
+        android:layout_height="80dp"
+        android:background="@android:color/transparent" />
+
+    <ImageView
+        android:id="@+id/Slotheatsink"
+        android:layout_width="120dp"
+        android:layout_height="70dp"
+        android:background="@android:color/transparent" />
+
+    <ImageView
+        android:id="@+id/Slotgpu1"
+        android:layout_width="120dp"
+        android:layout_height="70dp"
+        android:background="@android:color/transparent" />
+
+    <ImageView
+        android:id="@+id/Slotssd1"
+        android:layout_width="65dp"
+        android:layout_height="90dp"
+        android:background="@android:color/transparent" />
+
+    <ImageView
+        android:id="@+id/Slotpsu"
+        android:layout_width="120dp"
+        android:layout_height="70dp"
+        android:background="@android:color/transparent" />
+
+    <!-- ================= ITEMS (DRAGGABLE) ================= -->
+    <ImageView
+        android:id="@+id/ItemRam1"
+        android:layout_width="60dp"
+        android:layout_height="150dp"
+        android:layout_gravity="bottom|start"
+        android:layout_marginStart="20dp"
+        android:layout_marginBottom="40dp"
+        android:src="@drawable/ram"
+        android:clickable="true"
+        android:focusable="true" />
+
+    <ImageView
+        android:id="@+id/ItemCpu1"
+        android:layout_width="80dp"
+        android:layout_height="100dp"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginEnd="60dp"
+        android:layout_marginBottom="100dp"
+        android:src="@drawable/cpu"
+        android:clickable="true"
+        android:focusable="true" />
+
+    <ImageView
+        android:id="@+id/Itemssd1"
+        android:layout_width="100dp"
+        android:layout_height="70dp"
+        android:layout_gravity="bottom|end"
+        android:layout_marginEnd="20dp"
+        android:layout_marginBottom="120dp"
+        android:src="@drawable/ssd"
+        android:clickable="true"
+        android:focusable="true" />
+
+    <ImageView
+        android:id="@+id/Itemgpu1"
+        android:layout_width="120dp"
+        android:layout_height="70dp"
+        android:layout_gravity="bottom|end"
+        android:layout_marginEnd="20dp"
+        android:layout_marginBottom="20dp"
+        android:src="@drawable/gpu"
+        android:clickable="true"
+        android:focusable="true" />
+
+    <ImageView
+        android:id="@+id/Itempsu"
+        android:layout_width="120dp"
+        android:layout_height="70dp"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginEnd="-40dp"
+        android:layout_marginBottom="120dp"
+        android:src="@drawable/psu"
+        android:clickable="true"
+        android:focusable="true" />
+
+    <ImageView
+        android:id="@+id/Itemheatsink"
+        android:layout_width="120dp"
+        android:layout_height="70dp"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginEnd="20dp"
+        android:layout_marginBottom="30dp"
+        android:src="@drawable/heatsink"
+        android:clickable="true"
+        android:focusable="true" />
+
+    <!-- ================= UI ================= -->
+    <ImageButton
+        android:id="@+id/btnPause"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_gravity="top|end"
+        android:layout_margin="16dp"
+        android:background="@android:color/transparent"
+        android:src="@android:drawable/ic_media_pause" />
+
+    <ImageButton
+        android:id="@+id/btnRestart"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_gravity="top|start"
+        android:layout_margin="16dp"
+        android:background="@android:color/transparent"
+        android:src="@android:drawable/ic_menu_rotate" />
+
+    <ImageView
+        android:id="@+id/imgPauseOverlay"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:layout_gravity="center"
+        android:src="@android:drawable/ic_media_pause"
+        android:visibility="gone"
+        app:tint="@android:color/white" />
+
+    <TextView
+        android:id="@+id/txtTimer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|center"
+        android:layout_marginTop="10dp"
+        android:text="00:00"
+        android:textColor="@android:color/white"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <ImageButton
+        android:id="@+id/btnLogBook"
+        android:layout_width="60dp"
+        android:layout_height="50dp"
+        android:layout_marginStart="5dp"
+        android:layout_marginTop="60dp"
+        android:background="@android:color/transparent"
+        android:contentDescription="Log Book"
+        android:src="@drawable/clue"  />
+
+</FrameLayout>
+
